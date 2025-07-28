@@ -19,7 +19,7 @@ export const WhatsAppSidebar = ({
         <div className="sidebar-header-left">
           <div className="profile-avatar">
             <img 
-              src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&h=150&fit=crop&crop=face" 
+              src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw1fHxwcm9maWxlJTIwcGhvdG9zfGVufDB8fHx8MTc1MzY5MzMwM3ww&ixlib=rb-4.1.0&q=85" 
               alt="My Profile" 
             />
           </div>
