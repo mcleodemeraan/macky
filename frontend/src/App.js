@@ -12,15 +12,15 @@ function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [isDarkMode, setIsDarkMode] = useState(false);
 
-  // Mock chat data
+  // Mock chat data with diverse profiles
   const [chats, setChats] = useState([
     {
       id: 1,
-      name: 'John Doe',
+      name: 'Marcus Johnson',
       lastMessage: 'Hey! How are you doing?',
       timestamp: '12:30 PM',
       unreadCount: 2,
-      avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1633332755192-727a05c4013d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxoZWFkc2hvdHN8ZW58MHx8fHwxNzUzNjQ4NjY2fDA&ixlib=rb-4.1.0&q=85',
       isOnline: true,
       messages: [
         { id: 1, text: 'Hey there! 👋', sender: 'them', timestamp: '12:28 PM' },
@@ -33,7 +33,7 @@ function App() {
       lastMessage: 'Thanks for the help yesterday!',
       timestamp: '11:45 AM',
       unreadCount: 0,
-      avatar: 'https://images.unsplash.com/photo-1494790108755-2616b95b8ab2?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1627161683077-e34782c24d81?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxoZWFkc2hvdHN8ZW58MHx8fHwxNzUzNjQ4NjY2fDA&ixlib=rb-4.1.0&q=85',
       isOnline: false,
       messages: [
         { id: 1, text: 'Thanks for the help yesterday!', sender: 'them', timestamp: '11:45 AM' },
@@ -42,11 +42,11 @@ function App() {
     },
     {
       id: 3,
-      name: 'Team Project',
+      name: 'Development Team',
       lastMessage: 'Meeting at 3 PM today',
       timestamp: '10:20 AM',
       unreadCount: 5,
-      avatar: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1611432579699-484f7990b127?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwzfHxoZWFkc2hvdHN8ZW58MHx8fHwxNzUzNjQ4NjY2fDA&ixlib=rb-4.1.0&q=85',
       isOnline: false,
       isGroup: true,
       messages: [
@@ -57,28 +57,66 @@ function App() {
     },
     {
       id: 4,
-      name: 'Mom',
-      lastMessage: 'Don\'t forget dinner tonight',
+      name: 'David Rodriguez',
+      lastMessage: 'Don\'t forget our lunch meeting',
       timestamp: 'Yesterday',
       unreadCount: 0,
-      avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHw0fHxoZWFkc2hvdHN8ZW58MHx8fHwxNzUzNjQ4NjY2fDA&ixlib=rb-4.1.0&q=85',
       isOnline: false,
       messages: [
-        { id: 1, text: 'Don\'t forget dinner tonight', sender: 'them', timestamp: 'Yesterday' },
-        { id: 2, text: 'I\'ll be there at 7!', sender: 'me', timestamp: 'Yesterday' },
+        { id: 1, text: 'Don\'t forget our lunch meeting', sender: 'them', timestamp: 'Yesterday' },
+        { id: 2, text: 'I\'ll be there at 12:30!', sender: 'me', timestamp: 'Yesterday' },
       ]
     },
     {
       id: 5,
-      name: 'Alex Thompson',
+      name: 'Emma Chen',
       lastMessage: 'Let\'s catch up soon!',
       timestamp: 'Monday',
       unreadCount: 0,
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face',
+      avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxwcm9maWxlJTIwcGhvdG9zfGVufDB8fHx8MTc1MzY5MzMwM3ww&ixlib=rb-4.1.0&q=85',
       isOnline: true,
       messages: [
         { id: 1, text: 'Let\'s catch up soon!', sender: 'them', timestamp: 'Monday' },
         { id: 2, text: 'Absolutely! How about this weekend?', sender: 'me', timestamp: 'Monday' },
+      ]
+    },
+    {
+      id: 6,
+      name: 'James Miller',
+      lastMessage: 'Great job on the presentation!',
+      timestamp: 'Sunday',
+      unreadCount: 1,
+      avatar: 'https://images.unsplash.com/photo-1695927621677-ec96e048dce2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxwcm9maWxlJTIwcGhvdG9zfGVufDB8fHx8MTc1MzY5MzMwM3ww&ixlib=rb-4.1.0&q=85',
+      isOnline: false,
+      messages: [
+        { id: 1, text: 'Great job on the presentation!', sender: 'them', timestamp: 'Sunday' },
+      ]
+    },
+    {
+      id: 7,
+      name: 'Ryan Thompson',
+      lastMessage: 'See you at the gym tomorrow',
+      timestamp: 'Saturday',
+      unreadCount: 0,
+      avatar: 'https://images.unsplash.com/photo-1584999734482-0361aecad844?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxwcm9maWxlJTIwcGhvdG9zfGVufDB8fHx8MTc1MzY5MzMwM3ww&ixlib=rb-4.1.0&q=85',
+      isOnline: true,
+      messages: [
+        { id: 1, text: 'See you at the gym tomorrow', sender: 'them', timestamp: 'Saturday' },
+        { id: 2, text: 'Sure! What time works for you?', sender: 'me', timestamp: 'Saturday' },
+      ]
+    },
+    {
+      id: 8,
+      name: 'Jessica Parker',
+      lastMessage: 'Thanks for the book recommendation',
+      timestamp: 'Friday',
+      unreadCount: 0,
+      avatar: 'https://images.unsplash.com/photo-1540174401473-df5f1c06c716?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxwcm9maWxlJTIwcGhvdG9zfGVufDB8fHx8MTc1MzY5MzMwM3ww&ixlib=rb-4.1.0&q=85',
+      isOnline: false,
+      messages: [
+        { id: 1, text: 'Thanks for the book recommendation', sender: 'them', timestamp: 'Friday' },
+        { id: 2, text: 'You\'re going to love it! 📚', sender: 'me', timestamp: 'Friday' },
       ]
     }
   ]);
